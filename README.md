@@ -2,6 +2,10 @@
 
 ### `< Desenvolvedor em formação · Apaixonado por tecnologia & IA />`
 
+<a href="https://itallolugon.github.io"><img src="https://img.shields.io/badge/%F0%9F%91%89%20Conhe%C3%A7a%20meu%20portf%C3%B3lio-itallolugon.github.io-FFE15A?style=for-the-badge&labelColor=12292B" alt="Conheça meu portfólio: itallolugon.github.io" height="44"></a>
+
+**Projetos, trabalho atual e contato num só lugar: [itallolugon.github.io](https://itallolugon.github.io)**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itallo-arruda-lugon-113766374/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itallolugon)
 
@@ -89,6 +93,8 @@ Atualmente estou em busca de uma **oportunidade de estágio em TI** para crescer
 <div align="center">
 
 *"Eu aprendo fazendo. Cada projeto é uma aula."*
+
+[![Portfólio](https://img.shields.io/badge/Ver_meu_portf%C3%B3lio-FFE15A?style=for-the-badge&logo=googlechrome&logoColor=12292B)](https://itallolugon.github.io)
 
 ![Visitantes](https://komarev.com/ghpvc/?username=itallolugon&color=58a6ff&style=for-the-badge&label=VISITAS)
 
