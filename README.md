@@ -1,6 +1,6 @@
 <div align="center">
 
-### `< Desenvolvedor em formação · Apaixonado por tecnologia & IA />`
+### `< Desenvolvedor · Apaixonado por tecnologia & IA />`
 
 <a href="https://itallolugon.github.io"><img src="https://img.shields.io/badge/%F0%9F%91%89%20Conhe%C3%A7a%20meu%20portf%C3%B3lio-itallolugon.github.io-FFE15A?style=for-the-badge&labelColor=12292B" alt="Conheça meu portfólio: itallolugon.github.io" height="44"></a>
 
@@ -15,16 +15,16 @@
 
 ## 👋 Sobre mim
 
-Tenho 19 anos, sou estudante de **Análise e Desenvolvimento de Sistemas** na UNICESUSC, em Florianópolis. Aprendo muito mais na prática do que em teoria — então gosto de construir projetos reais para absorver o que estudo.
+Tenho 19 anos, sou formado em **Análise e Desenvolvimento de Sistemas** pela UNICESUSC, em Florianópolis. Aprendo muito mais na prática do que em teoria — então gosto de construir projetos reais para absorver o que estudo.
 
 Tenho interesse especial em **Inteligência Artificial**, desenvolvimento web e tudo que envolve resolver problemas de forma inteligente com código.
 
-Atualmente estou em busca de uma **oportunidade de estágio em TI** para crescer dentro da área.
+Hoje trabalho na **Nezi** e na **A Garantia Inteligente**.
 
 - 🎂 19 anos
-- 📚 Análise e Desenvolvimento de Sistemas — UNICESUSC, Florianópolis, SC
+- 📚 Formado em Análise e Desenvolvimento de Sistemas — UNICESUSC, Florianópolis, SC
 - 🎯 Foco em Desenvolvimento Web, Inteligência Artificial e Backend
-- 🔍 Buscando estágio em TI
+- 💼 Trabalhando na Nezi e na A Garantia Inteligente
 - 💡 Aprendo muito mais na prática do que na teoria
 
 ---
