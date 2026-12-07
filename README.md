@@ -82,7 +82,7 @@ Hoje trabalho na **Nezi** e na **A Garantia Inteligente**.
 
 ## 💼 Experiência
 
-- 🏢 **Nezi** — desenvolvo o app (React, TypeScript, Supabase, API da Meta e IA)
+- 🏢 **Nezi**: desenvolvo o **Nezi Social Media**, app de gestão de Instagram para empresas (React, TypeScript, Supabase, API da Meta e IA)
 - 🏢 **A Garantia Inteligente**
 - 🎓 **Formado em ADS** — UNICESUSC, Florianópolis (2026)
 - 🔧 Experiência prática com ferramentas de atendimento e suporte: **Outlook**, **Gmail**, **Zendesk**, **Jira**
