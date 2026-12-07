@@ -82,7 +82,9 @@ Hoje trabalho na **Nezi** e na **A Garantia Inteligente**.
 
 ## 💼 Experiência
 
-- 🎓 **Estudante de ADS** — UNICESUSC, Florianópolis (em andamento)
+- 🏢 **Nezi** — desenvolvo o app (React, TypeScript, Supabase, API da Meta e IA)
+- 🏢 **A Garantia Inteligente**
+- 🎓 **Formado em ADS** — UNICESUSC, Florianópolis (2026)
 - 🔧 Experiência prática com ferramentas de atendimento e suporte: **Outlook**, **Gmail**, **Zendesk**, **Jira**
 - 💡 Desenvolvimento de projetos autorais com foco em IA e automação
 - 📊 Apresentações técnicas — incluindo projeto de sustentabilidade *"Energia Inteligente"* com cálculos físicos e propostas reais de redução de consumo elétrico
